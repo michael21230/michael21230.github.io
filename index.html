@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les jeux de Michael</title>
+<meta name="description" content="Tous les jeux de Michael, gratuits, sur Android et PC : Michael contre l'Invasion et Tôle Froissée.">
+<meta property="og:title" content="Les jeux de Michael">
+<meta property="og:description" content="Des jeux gratuits faits maison, sur Android et PC.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://michael21230.github.io/img/tole.jpg">
+<link rel="icon" href="img/tole-icone.png">
+<style>
+  :root{--bg:#0b0c12;--card:#151722;--line:rgba(255,255,255,.08);--txt:#eef0f6;--dim:#a4a9bb}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--txt);line-height:1.55;
+       background:radial-gradient(900px 500px at 15% -10%,rgba(255,140,40,.16),transparent 60%),
+                  radial-gradient(900px 500px at 85% -5%,rgba(120,230,100,.13),transparent 60%),var(--bg);
+       -webkit-text-size-adjust:100%}
+  .wrap{max-width:1040px;margin:0 auto;padding:54px 22px 60px}
+  header{text-align:center;margin-bottom:44px}
+  header h1{font-size:clamp(2em,6vw,3.2em);margin:0;letter-spacing:.5px;line-height:1.1;font-weight:900}
+  header h1 span{background:linear-gradient(90deg,#ffb14a,#ff6a2a 45%,#8fe36b 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  header p{color:var(--dim);font-size:1.1em;margin:.8em auto 0;max-width:40ch}
+  .games{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:26px}
+  .game{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;
+        box-shadow:0 16px 40px rgba(0,0,0,.45);transition:transform .2s ease,box-shadow .2s ease}
+  .game:hover{transform:translateY(-4px);box-shadow:0 22px 50px rgba(0,0,0,.55)}
+  .shot{position:relative;display:block;aspect-ratio:16/9}
+  .shot > img:first-child{width:100%;height:100%;object-fit:cover;display:block;transition:filter .3s ease}
+  .game:hover .shot > img:first-child{filter:brightness(1.1) saturate(1.1)}
+  .shot .ico{position:absolute;z-index:2;left:16px;bottom:-30px;width:72px;height:72px;border-radius:18px;border:3px solid var(--card);box-shadow:0 6px 16px rgba(0,0,0,.5)}
+  .body{padding:42px 22px 24px;display:flex;flex-direction:column;flex:1}
+  .body h2{margin:0 0 4px;font-size:1.55em;line-height:1.2}
+  .kind{font-size:.86em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+  .tole .kind{color:#ffa24a} .michael .kind{color:#8fe36b}
+  .body p{color:#cfd3e0;margin:0 0 16px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+  .chips span{font-size:.84em;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--dim)}
+  .btns{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+  .btn{flex:1 1 auto;white-space:nowrap;text-align:center;text-decoration:none;font-weight:800;padding:14px 16px;border-radius:14px;transition:filter .15s}
+  .btn:hover{filter:brightness(1.12)}
+  .tole .main{background:linear-gradient(135deg,#ff9a2e,#ff5a1f);color:#1b0d03}
+  .michael .main{background:linear-gradient(135deg,#7fe05c,#3cb83a);color:#06140a}
+  .alt{border:1px solid var(--line);color:var(--txt);background:rgba(255,255,255,.04)}
+  .more{margin-top:46px;text-align:center;color:var(--dim)}
+  .more a.don{display:inline-block;margin-top:12px;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:800;color:#2a1d00;background:linear-gradient(135deg,#ffd75a,#ffb72e)}
+  footer{margin-top:50px;text-align:center;color:#6f7487;font-size:.85em}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><span>Les jeux de Michael</span></h1>
+    <p>Des jeux faits maison, gratuits, sur Android et PC. Clique sur un jeu pour le découvrir et le télécharger.</p>
+  </header>
+
+  <div class="games">
+    <article class="game tole">
+      <a class="shot" href="https://michael21230.github.io/tole-froissee/"><img src="img/tole.jpg" alt="Tôle Froissée : explosion dans un village"><img class="ico" src="img/tole-icone.png" alt=""></a>
+      <div class="body">
+        <h2>Tôle Froissée</h2>
+        <div class="kind">Course arcade</div>
+        <p>Courses à tombeau ouvert sur les routes de France : double la circulation, éjecte tes rivaux dans le décor… et fais tout sauter !</p>
+        <div class="chips"><span>20 circuits</span><span>4 régions</span><span>8 voitures</span><span>Android · PC</span></div>
+        <div class="btns">
+          <a class="btn main" href="https://michael21230.github.io/tole-froissee/">Découvrir le jeu</a>
+          <a class="btn alt" href="https://drive.usercontent.google.com/download?id=1CZzkq-TAlRphtOr63J1_VuX9WgXCVpGJ&amp;export=download&amp;confirm=t">📥 Android</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="game michael">
+      <a class="shot" href="https://michael21230.github.io/michael-invasion/"><img src="img/michael.jpg" alt="Michael contre l'Invasion : face au chef des aliens"><img class="ico" src="img/michael-icone.png" alt=""></a>
+      <div class="body">
+        <h2>Michael contre l'Invasion</h2>
+        <div class="kind">Tir en 3D</div>
+        <p>Un seul homme. Une invasion d'aliens. Du camping jusqu’à la salle du trône des aliens, dézingue-les tous !</p>
+        <div class="chips"><span>20 chapitres</span><span>5 armes</span><span>Niveaux bonus</span><span>Android · PC</span></div>
+        <div class="btns">
+          <a class="btn main" href="https://michael21230.github.io/michael-invasion/">Découvrir le jeu</a>
+          <a class="btn alt" href="https://drive.google.com/uc?export=download&amp;id=1ZrgKcWUBkRzpuVVNFpbdYEfzohHbWf1o">📥 Android</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="more">
+    D'autres jeux sont en préparation… Si mes jeux te plaisent, un petit don m'encourage à continuer.<br>
+    <a class="don" href="https://www.paypal.me/michaelguichot" target="_blank" rel="noopener">💛 Faire un don</a>
+  </div>
+
+  <footer>Jeux gratuits, faits maison.</footer>
+</div>
+</body>
+</html>
