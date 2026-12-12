@@ -1,9 +1,9 @@
 {
  "app": {
-  "code": 2,
-  "name": "1.1",
+  "code": 3,
+  "name": "1.2",
   "apk": "https://michael21230.github.io/bibliotheque/JeuxDeMichael.apk",
-  "notes": "Correction : la liste des jeux s’affiche dès l’ouverture."
+  "notes": "Nouveau : « Contacter le développeur » en bas de l’appli, pour m’écrire un bug, une idée ou un petit mot."
  },
  "news": [
   {
