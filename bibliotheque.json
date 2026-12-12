@@ -1,27 +1,61 @@
 {
-  "app": {"code": 1, "name": "1.0", "apk": "https://michael21230.github.io/bibliotheque/JeuxDeMichael.apk", "notes": ""},
-  "news": [
-    {"date": "2026-12-12", "title": "Bienvenue dans la bibliothèque !", "text": "Tous mes jeux au même endroit : installe-les, mets-les à jour et lance-les d'ici. Les nouveautés arrivent toutes seules."},
-    {"date": "2026-12-12", "title": "Tôle Froissée passe en version 1.0", "text": "30 circuits dans 6 régions, 11 voitures, des chocs plus réalistes et une intro refaite.", "game": "tole"}
-  ],
-  "games": [
-    {"id": "tole", "name": "Tôle Froissée", "kind": "Course arcade", "color": "#ff7a24",
-     "pkg": "fr.michaelg.tolefroissee",
-     "desc": "Courses à tombeau ouvert sur les routes de France : double la circulation, éjecte tes rivaux dans le décor… et fais tout sauter !",
-     "chips": ["30 circuits", "6 régions", "11 voitures"],
-     "img": "https://michael21230.github.io/img/tole.jpg", "icon": "https://michael21230.github.io/img/tole-icone.png",
-     "version": "https://drive.google.com/uc?export=download&id=14UK8lP_3eSq8Ayo1RgqSF45ilZs3ONlG",
-     "apk": "https://drive.usercontent.google.com/download?id=1CZzkq-TAlRphtOr63J1_VuX9WgXCVpGJ&export=download&confirm=t",
-     "page": "https://michael21230.github.io/tole-froissee/"},
-    {"id": "michael", "name": "Michael contre l'Invasion", "kind": "Tir en 3D", "color": "#56c93f",
-     "pkg": "fr.maxkaboum.game",
-     "desc": "Un seul homme. Une invasion d'aliens. Du camping jusqu'à la salle du trône des aliens, dézingue-les tous !",
-     "chips": ["20 chapitres", "5 armes", "Niveaux bonus"],
-     "img": "https://michael21230.github.io/img/michael.jpg", "icon": "https://michael21230.github.io/img/michael-icone.png",
-     "version": "https://drive.google.com/uc?export=download&id=1DVHNg4FWPuw9OVOtUButSsHtBeISywZW",
-     "apk": "https://drive.usercontent.google.com/download?id=1ZrgKcWUBkRzpuVVNFpbdYEfzohHbWf1o&export=download&confirm=t",
-     "page": "https://michael21230.github.io/michael-invasion/"}
-  ],
-  "don": "https://www.paypal.me/michaelguichot",
-  "site": "https://michael21230.github.io/"
+ "app": {
+  "code": 2,
+  "name": "1.1",
+  "apk": "https://michael21230.github.io/bibliotheque/JeuxDeMichael.apk",
+  "notes": "Correction : la liste des jeux s’affiche dès l’ouverture."
+ },
+ "news": [
+  {
+   "date": "2026-12-12",
+   "title": "Bienvenue dans la bibliothèque !",
+   "text": "Tous mes jeux au même endroit : installe-les, mets-les à jour et lance-les d'ici. Les nouveautés arrivent toutes seules."
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Tôle Froissée passe en version 1.0",
+   "text": "30 circuits dans 6 régions, 11 voitures, des chocs plus réalistes et une intro refaite.",
+   "game": "tole"
+  }
+ ],
+ "games": [
+  {
+   "id": "tole",
+   "name": "Tôle Froissée",
+   "kind": "Course arcade",
+   "color": "#ff7a24",
+   "pkg": "fr.michaelg.tolefroissee",
+   "desc": "Courses à tombeau ouvert sur les routes de France : double la circulation, éjecte tes rivaux dans le décor… et fais tout sauter !",
+   "chips": [
+    "30 circuits",
+    "6 régions",
+    "11 voitures"
+   ],
+   "img": "https://michael21230.github.io/img/tole.jpg",
+   "icon": "https://michael21230.github.io/img/tole-icone.png",
+   "version": "https://drive.google.com/uc?export=download&id=14UK8lP_3eSq8Ayo1RgqSF45ilZs3ONlG",
+   "apk": "https://drive.usercontent.google.com/download?id=1CZzkq-TAlRphtOr63J1_VuX9WgXCVpGJ&export=download&confirm=t",
+   "page": "https://michael21230.github.io/tole-froissee/"
+  },
+  {
+   "id": "michael",
+   "name": "Michael contre l'Invasion",
+   "kind": "Tir en 3D",
+   "color": "#56c93f",
+   "pkg": "fr.maxkaboum.game",
+   "desc": "Un seul homme. Une invasion d'aliens. Du camping jusqu'à la salle du trône des aliens, dézingue-les tous !",
+   "chips": [
+    "20 chapitres",
+    "5 armes",
+    "Niveaux bonus"
+   ],
+   "img": "https://michael21230.github.io/img/michael.jpg",
+   "icon": "https://michael21230.github.io/img/michael-icone.png",
+   "version": "https://drive.google.com/uc?export=download&id=1DVHNg4FWPuw9OVOtUButSsHtBeISywZW",
+   "apk": "https://drive.usercontent.google.com/download?id=1ZrgKcWUBkRzpuVVNFpbdYEfzohHbWf1o&export=download&confirm=t",
+   "page": "https://michael21230.github.io/michael-invasion/"
+  }
+ ],
+ "don": "https://www.paypal.me/michaelguichot",
+ "site": "https://michael21230.github.io/"
 }
