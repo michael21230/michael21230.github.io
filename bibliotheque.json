@@ -1,9 +1,9 @@
 {
  "app": {
-  "code": 4,
-  "name": "1.3",
+  "code": 5,
+  "name": "1.4",
   "apk": "https://michael21230.github.io/bibliotheque/JeuxDeMichael.apk",
-  "notes": "Nouveau : « Partager l’appli » avec un QR code à faire scanner et un bouton pour envoyer le lien, et « Contacter le développeur »."
+  "notes": "Les actus prennent moins de place : seule la dernière s'affiche, les autres sont derrière « Voir les actus précédentes »."
  },
  "news": [
   {
