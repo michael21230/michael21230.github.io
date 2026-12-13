@@ -8,6 +8,14 @@
  "news": [
   {
    "date": "2026-12-13",
+   "title": "Rappel : on cherche des testeurs !",
+   "text": "Pour que Michael contre l'Invasion sorte sur le Play Store, Google exige 12 testeurs Android pendant 14 jours. Tu veux m'aider ? Envoie-moi ton adresse Gmail, je t'ajoute à la liste.",
+   "game": "michael",
+   "url": "https://michael21230.github.io/michael-invasion/#cform",
+   "btn": "Je participe"
+  },
+  {
+   "date": "2026-12-13",
    "title": "Michael contre l'Invasion 8.6",
    "text": "Le jeu porte maintenant son nom complet sous l'icône, et sur Android il installe lui-même ses prochaines mises à jour.",
    "game": "michael"
