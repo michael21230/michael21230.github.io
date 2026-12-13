@@ -8,6 +8,12 @@
  "news": [
   {
    "date": "2026-12-13",
+   "title": "Michael contre l'Invasion 8.6",
+   "text": "Le jeu porte maintenant son nom complet sous l'icône, et sur Android il installe lui-même ses prochaines mises à jour.",
+   "game": "michael"
+  },
+  {
+   "date": "2026-12-13",
    "title": "Tôle Froissée 1.0.2 : le Carnet de route",
    "text": "Une collection à compléter : véhicules, rivaux, circulation, engins du ciel, monuments et régions, débloqués en gagnant des médailles, avec une vue 3D de chaque découverte. Et aussi des monuments plus détaillés, de nouvelles vaches et une nouvelle abbaye.",
    "game": "tole"
