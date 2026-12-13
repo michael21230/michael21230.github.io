@@ -7,6 +7,12 @@
  },
  "news": [
   {
+   "date": "2026-12-13",
+   "title": "Tôle Froissée 1.0.2 : le Carnet de route",
+   "text": "Une collection à compléter : véhicules, rivaux, circulation, engins du ciel, monuments et régions, débloqués en gagnant des médailles, avec une vue 3D de chaque découverte. Et aussi des monuments plus détaillés, de nouvelles vaches et une nouvelle abbaye.",
+   "game": "tole"
+  },
+  {
    "date": "2026-12-12",
    "title": "Tôle Froissée 1.0.1 : défis et étoiles",
    "text": "Chaque course a 2 défis (un nombre d'éjections et la station ouverte) qui donnent des étoiles dans le tableau Carrière. Nouvel écran de choix avec l'objectif, les défis et le plan du circuit, et la vue de la voiture seule.",
