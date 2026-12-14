@@ -7,6 +7,12 @@
  },
  "news": [
   {
+   "date": "2026-12-14",
+   "title": "Tôle Froissée 1.0.3",
+   "text": "Plus d'écran noir sur PC Linux et Steam Deck, et un clavier à l'écran pour taper ton nom à la manette. La musique de l'intro démarre enfin à l'heure. Nouveau tableau des résultats avec un bandeau qui annonce ce que tu as débloqué, chasses aux éjections plus exigeantes, et « Nouvelle carrière » repart vraiment de zéro.",
+   "game": "tole"
+  },
+  {
    "date": "2026-12-13",
    "title": "Rappel : on cherche des testeurs !",
    "text": "Pour que Michael contre l'Invasion sorte sur le Play Store, Google exige 12 testeurs Android pendant 14 jours. Tu veux m'aider ? Envoie-moi ton adresse Gmail, je t'ajoute à la liste.",
