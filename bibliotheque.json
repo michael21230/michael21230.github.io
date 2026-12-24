@@ -7,6 +7,12 @@
   },
   "news": [
     {
+      "date": "2026-12-24",
+      "title": "Tôle Froissée 1.0.5",
+      "text": "Les menus sont plus lisibles sur les petits écrans : tableau Carrière, choix de la voiture et résultats. Et si tu as agrandi la police de ton téléphone, elle ne déforme plus l'affichage.",
+      "game": "tole"
+    },
+    {
       "date": "2026-12-20",
       "title": "Nouveau jeu : Système Nomade !",
       "text": "Mon 3e jeu est sorti : aménage ton van en 3D (batterie, panneaux solaires, frigo, lit, cuisine, eau…), puis pars en vacances avec tes voyageurs, du lac en été à la neige en montagne. 12 expéditions, 3 vans, et un guide pour comprendre l'électricité d'un van même sans rien y connaître.",
