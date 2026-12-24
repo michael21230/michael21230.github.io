@@ -8,6 +8,12 @@
   "news": [
     {
       "date": "2026-12-24",
+      "title": "Michael contre l'Invasion 8.8",
+      "text": "Le jeu garde une mémoire légère du début à la fin, la caravane n'éblouit plus de près, et plusieurs écrans sont plus lisibles.",
+      "game": "michael"
+    },
+    {
+      "date": "2026-12-24",
       "title": "Tôle Froissée 1.0.5",
       "text": "Les menus sont plus lisibles sur les petits écrans : tableau Carrière, choix de la voiture et résultats. Et si tu as agrandi la police de ton téléphone, elle ne déforme plus l'affichage.",
       "game": "tole"
