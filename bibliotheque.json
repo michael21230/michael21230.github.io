@@ -7,6 +7,12 @@
   },
   "news": [
     {
+      "date": "2026-12-25",
+      "title": "Système Nomade 1.0.45",
+      "text": "Le jeu se lance en quelques secondes et il est beaucoup plus fluide, même sur un téléphone modeste. Les boutiques et l'atelier ont de vraies fenêtres, une panne sèche ne bloque plus le van, les bouchons du village se défont tout seuls, et la version Linux ne plante plus.",
+      "game": "nomade"
+    },
+    {
       "date": "2026-12-24",
       "title": "Michael contre l'Invasion 8.8",
       "text": "Le jeu garde une mémoire légère du début à la fin, la caravane n'éblouit plus de près, et plusieurs écrans sont plus lisibles.",
