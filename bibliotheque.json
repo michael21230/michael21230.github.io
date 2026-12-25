@@ -1,11 +1,16 @@
 {
   "app": {
-    "code": 5,
-    "name": "1.4",
+    "code": 6,
+    "name": "1.5",
     "apk": "https://michael21230.github.io/bibliotheque/JeuxDeMichael.apk",
-    "notes": "Les actus prennent moins de place : seule la dernière s'affiche, les autres sont derrière « Voir les actus précédentes »."
+    "notes": "Les jeux et leurs mises à jour viennent maintenant de GitHub : plus besoin de Google Drive."
   },
   "news": [
+    {
+      "date": "2026-12-25",
+      "title": "Les jeux passent sur GitHub",
+      "text": "Michael contre l'Invasion 8.9, Tôle Froissée 1.0.6 et Système Nomade 1.0.46 : installe cette mise à jour, elle change l'adresse où le jeu cherche les suivantes. Rien ne change dans les jeux et ta partie est conservée."
+    },
     {
       "date": "2026-12-25",
       "title": "Système Nomade 1.0.45",
@@ -101,9 +106,10 @@
       ],
       "img": "https://michael21230.github.io/img/nomade.jpg",
       "icon": "https://michael21230.github.io/img/nomade-icone.png",
-      "version": "https://drive.google.com/uc?export=download&id=1_7sg4dY9ZaoxD_pDqIcvjRp2F1aJCT5A",
-      "apk": "https://drive.usercontent.google.com/download?id=18R9182UVGtEwJhZXgqVpq8a7Qlr4RxAk&export=download&confirm=t",
-      "page": "https://michael21230.github.io/systeme-nomade/"
+      "version": "https://michael21230.github.io/systeme-nomade/version.json",
+      "apk": "https://michael21230.github.io/systeme-nomade/SystemeNomade.apk",
+      "page": "https://michael21230.github.io/systeme-nomade/",
+      "gh": "https://github.com/michael21230/systeme-nomade/releases/latest/download/SystemeNomade.apk"
     },
     {
       "id": "tole",
@@ -119,9 +125,10 @@
       ],
       "img": "https://michael21230.github.io/img/tole.jpg",
       "icon": "https://michael21230.github.io/img/tole-icone.png",
-      "version": "https://drive.google.com/uc?export=download&id=14UK8lP_3eSq8Ayo1RgqSF45ilZs3ONlG",
-      "apk": "https://drive.usercontent.google.com/download?id=1CZzkq-TAlRphtOr63J1_VuX9WgXCVpGJ&export=download&confirm=t",
-      "page": "https://michael21230.github.io/tole-froissee/"
+      "version": "https://michael21230.github.io/tole-froissee/version.json",
+      "apk": "https://michael21230.github.io/tole-froissee/ToleFroissee.apk",
+      "page": "https://michael21230.github.io/tole-froissee/",
+      "gh": "https://github.com/michael21230/tole-froissee/releases/latest/download/ToleFroissee.apk"
     },
     {
       "id": "michael",
@@ -137,9 +144,10 @@
       ],
       "img": "https://michael21230.github.io/img/michael.jpg",
       "icon": "https://michael21230.github.io/img/michael-icone.png",
-      "version": "https://drive.google.com/uc?export=download&id=1DVHNg4FWPuw9OVOtUButSsHtBeISywZW",
-      "apk": "https://drive.usercontent.google.com/download?id=1ZrgKcWUBkRzpuVVNFpbdYEfzohHbWf1o&export=download&confirm=t",
-      "page": "https://michael21230.github.io/michael-invasion/"
+      "version": "https://michael21230.github.io/michael-invasion/version.json",
+      "apk": "https://michael21230.github.io/michael-invasion/MichaelInvasion.apk",
+      "page": "https://michael21230.github.io/michael-invasion/",
+      "gh": "https://github.com/michael21230/michael-invasion/releases/latest/download/MichaelInvasion.apk"
     }
   ],
   "don": "https://www.paypal.me/michaelguichot",
