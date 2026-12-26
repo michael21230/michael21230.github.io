@@ -7,6 +7,12 @@
   },
   "news": [
     {
+      "date": "2026-12-26",
+      "title": "Nitropole : l'avant-première est là",
+      "text": "Mon 4e jeu sort le 1er janvier 2027 à minuit : de la course, la nuit, sous la pluie. En attendant, regarde l'intro, monte dans la Fokus arrêtée au feu rouge et ouvre tout. Ce n'est pas encore le jeu : à minuit, le feu passe au vert.",
+      "game": "nitropole"
+    },
+    {
       "date": "2026-12-25",
       "title": "Les jeux passent sur GitHub",
       "text": "Michael contre l'Invasion 8.9, Tôle Froissée 1.0.6 et Système Nomade 1.0.46 : installe cette mise à jour, elle change l'adresse où le jeu cherche les suivantes. Rien ne change dans les jeux et ta partie est conservée."
@@ -92,6 +98,25 @@
     }
   ],
   "games": [
+    {
+      "id": "nitropole",
+      "name": "Nitropole : avant-première",
+      "kind": "Sortie le 1er janvier à minuit",
+      "color": "#ff4fd2",
+      "pkg": "fr.michaelg.nitropole.avant",
+      "desc": "Ce n'est pas encore le jeu : regarde l'intro, monte dans la Fokus arrêtée au feu rouge, ouvre tout, et attends minuit.",
+      "chips": [
+        "Intro du jeu",
+        "Compte à rebours",
+        "47 Mo"
+      ],
+      "img": "https://michael21230.github.io/img/nitropole.jpg",
+      "icon": "https://michael21230.github.io/img/nitropole-icone.png",
+      "version": "https://michael21230.github.io/nitropole/version.json",
+      "apk": "https://github.com/michael21230/nitropole/releases/download/avant-premiere/Nitropole-avant-premiere.apk",
+      "page": "https://michael21230.github.io/nitropole/",
+      "gh": "https://github.com/michael21230/nitropole/releases/download/avant-premiere/Nitropole-avant-premiere.apk"
+    },
     {
       "id": "nomade",
       "name": "Système Nomade",
