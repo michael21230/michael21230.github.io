@@ -38,7 +38,7 @@
     {
       "date": "2026-12-20",
       "title": "Nouveau jeu : Système Nomade !",
-      "text": "Mon 3e jeu est sorti : aménage ton van en 3D (batterie, panneaux solaires, frigo, lit, cuisine, eau…), puis pars en vacances avec tes voyageurs, du lac en été à la neige en montagne. 12 expéditions, 3 vans, et un guide pour comprendre l'électricité d'un van même sans rien y connaître.",
+      "text": "Mon 3e jeu est sorti : aménage ton van en 3D (batterie, panneaux solaires, frigo, lit, cuisine, eau…), puis pars en vacances avec tes voyageurs, du lac en été à la neige en montagne. 9 expéditions, 3 vans, et un guide pour comprendre l'électricité d'un van même sans rien y connaître.",
       "game": "nomade"
     },
     {
@@ -125,7 +125,7 @@
       "pkg": "fr.michaelg.systemenomade",
       "desc": "Aménage ton van, de la batterie au lit, puis emmène tes voyageurs en vacances loin de tout… sans tomber en panne d'électricité !",
       "chips": [
-        "12 expéditions",
+        "9 expéditions",
         "3 vans",
         "Électricité réaliste"
       ],
