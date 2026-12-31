@@ -7,6 +7,12 @@
   },
   "news": [
     {
+      "date": "2027-01-01",
+      "title": "Bonne année 2027 : Nitropole est sorti !",
+      "text": "Le feu est vert, sur Android et sur PC. 40 courses, 11 voitures à transformer, une ville ouverte et une vraie histoire. Tu peux supprimer l'avant-première.",
+      "game": "nitropole"
+    },
+    {
       "date": "2026-12-26",
       "title": "Nitropole : l'avant-première est là",
       "text": "Mon 4e jeu sort le 1er janvier 2027 à minuit : de la course, la nuit, sous la pluie. En attendant, regarde l'intro, monte dans la Fokus arrêtée au feu rouge et ouvre tout. Ce n'est pas encore le jeu : à minuit, le feu passe au vert.",
@@ -100,22 +106,22 @@
   "games": [
     {
       "id": "nitropole",
-      "name": "Nitropole : avant-première",
-      "kind": "Sortie le 1er janvier à minuit",
+      "name": "Nitropole",
+      "kind": "Course de nuit",
       "color": "#ff4fd2",
-      "pkg": "fr.michaelg.nitropole.avant",
-      "desc": "Ce n'est pas encore le jeu : regarde l'intro, monte dans la Fokus arrêtée au feu rouge, ouvre tout, et attends minuit.",
+      "pkg": "fr.michaelg.nitropole",
+      "desc": "Un jeu de course, la nuit, sous la pluie. Transforme ta Fokus, bats le Baron et gagne la ville.",
       "chips": [
-        "Intro du jeu",
-        "Compte à rebours",
-        "47 Mo"
+        "40 courses",
+        "11 voitures",
+        "Ville ouverte"
       ],
-      "img": "https://michael21230.github.io/img/nitropole.jpg",
+      "img": "https://michael21230.github.io/img/nitropole-vert.jpg",
       "icon": "https://michael21230.github.io/img/nitropole-icone.png",
       "version": "https://michael21230.github.io/nitropole/version.json",
-      "apk": "https://github.com/michael21230/nitropole/releases/download/avant-premiere/Nitropole-avant-premiere.apk",
+      "apk": "https://github.com/michael21230/nitropole/releases/latest/download/Nitropole.apk",
       "page": "https://michael21230.github.io/nitropole/",
-      "gh": "https://github.com/michael21230/nitropole/releases/download/avant-premiere/Nitropole-avant-premiere.apk"
+      "gh": "https://github.com/michael21230/nitropole/releases/latest/download/Nitropole.apk"
     },
     {
       "id": "nomade",
